@@ -1,0 +1,9 @@
+
+services:
+  - type: web
+    name: neon-war-2099
+    runtime: node
+    plan: free
+    buildCommand: unzip -o NEON_WAR_2099_MULTIPLAYER_ONLINE.zip && npm install
+    startCommand: npm start
+    healthCheckPath: /health
